@@ -5,9 +5,9 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "webpack -d --watch",
-    "start": "node ./server/index.js",
-    "build": "webpack -p",
+    "dev": "node init && webpack -d --watch",
+    "start": "node init && node ./server/index.js",
+    "build": "node init && webpack -p",
     "react-dev": "webpack -d --watch",
     "server-dev": "nodemon server/index.js",
     "postinstall": "webpack",
